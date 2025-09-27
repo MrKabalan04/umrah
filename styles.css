@@ -1,0 +1,187 @@
+:root {
+  --primary: #1d656b;
+  --primary-dark: #134447;
+  --primary-light: #4ca6ab;
+  --background: #f4f7f7;
+  --accent: #f2b632;
+  --accent-alt: #e76f51;
+}
+
+body {
+  font-family: 'Tahoma', sans-serif;
+  background-color: var(--background);
+  margin: 0;
+}
+
+/* Top Bar */
+.topbar {
+  background-color: var(--primary-dark);
+}
+
+.topbar .nav-link {
+  color: var(--background) !important;
+  font-size: 0.9rem;
+  transition: color 0.3s;
+}
+
+.topbar .nav-link:hover {
+  color: var(--accent) !important;
+}
+
+/* Main Navbar */
+.mainbar {
+  background-color: var(--primary);
+}
+
+.mainbar .nav-link {
+  color: white !important;
+  margin-left: 10px;
+  margin-right: 10px;
+  padding: 8px 12px;
+  border-radius: 5px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.mainbar .nav-link:hover,
+.mainbar .nav-link.active {
+  background-color: var(--primary-dark);
+  color: var(--accent) !important;
+}
+
+.mainbar .dropdown-menu {
+  background-color: var(--primary);
+  border: none;
+  min-width: 200px;
+}
+
+.mainbar .dropdown-item {
+  color: white;
+}
+
+.mainbar .dropdown-item:hover {
+  background-color: var(--primary-dark);
+  color: var(--accent);
+}
+
+/* Hero Section */
+.hero {
+  position: relative;
+  background-image: url('makk0.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(0, 0, 0, 0.4); /* dark overlay for readability */
+  z-index: 1;
+}
+
+.hero .hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 0 20px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  line-height: 1.2;
+}
+
+.btn-accent {
+  background-color: var(--accent);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 30px;
+  font-size: 1.1rem;
+  transition: background-color 0.3s;
+}
+
+.btn-accent:hover {
+  background-color: var(--accent-alt);
+}
+
+.download-buttons img {
+  border-radius: 8px;
+  transition: transform 0.3s;
+}
+
+.download-buttons img:hover {
+  transform: scale(1.05);
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .btn-accent {
+    padding: 10px 20px;
+    font-size: 1rem;
+  }
+
+  .download-buttons img {
+    height: 40px;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .download-buttons {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .download-buttons img {
+    height: 45px;
+  }
+}
+
+.about {
+  background-color: var(--background);
+}
+
+.about h2 {
+  color: var(--primary-dark);
+  font-size: 2rem;
+}
+
+.about p {
+  color: #333;
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.about-img {
+  max-width: 80%;
+  height: auto;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .about h2 {
+    font-size: 1.6rem;
+    text-align: center;
+  }
+  .about p {
+    font-size: 1rem;
+    text-align: center;
+  }
+  .about .btn {
+    display: block;
+    margin: 0 auto;
+  }
+}
